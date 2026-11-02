@@ -45,9 +45,8 @@ tax filing. Upgrading does not create a central account.
 
 This packaging repository is public so you can see exactly what Umbrel installs
 and how it is configured. The [BitGarth application source code](https://github.com/BitGarth/bitgarth)
-is published under the Functional Source License 1.1 (FSL-1.1-ALv2). Each
-release becomes available under the Apache License 2.0 on its second
-anniversary.
+is published under the GNU Affero General Public License, version 3 only
+(`AGPL-3.0-only`).
 
 ## Support and security
 
