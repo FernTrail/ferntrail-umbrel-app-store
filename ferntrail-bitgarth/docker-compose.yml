@@ -5,6 +5,7 @@ services:
     environment:
       APP_HOST: ferntrail-bitgarth_web_1
       APP_PORT: 8080
+      PROXY_AUTH_WHITELIST: "/api/*"
 
   web:
     image: bitgarth/bitgarth:0.5.0@sha256:80981501252ab0e13b7c271409a9a5c070609e52c29de36e29e4ca7f745c9153
