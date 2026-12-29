@@ -8,7 +8,7 @@ services:
       PROXY_AUTH_WHITELIST: "/api/*"
 
   web:
-    image: bitgarth/bitgarth:0.5.0@sha256:80981501252ab0e13b7c271409a9a5c070609e52c29de36e29e4ca7f745c9153
+    image: bitgarth/bitgarth:0.5.1@sha256:75c0600251d43ecbaefcef05f5133f1c23cfca5bb74a11703d1e7195ee4ac7ca
     restart: on-failure
     stop_grace_period: 1m
     volumes:
